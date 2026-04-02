@@ -1,0 +1,21 @@
+Package: edify
+Title: Lesson-First AI Learning Runtime for R
+Version: 0.0.1
+Authors@R: person("Guangchuang", "Yu", , "guangchuangyu@gmail.com", role = c("aut", "cre"))
+Description: Provides a lesson-first runtime for authoring, validating,
+    previewing, and running interactive learning materials in Markdown.
+    The package centers teaching structure, explicit assessment rules,
+    and controlled AI coaching workflows that can integrate with model
+    providers through external SDK layers.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: 
+    R6, 
+    stats, 
+    yaml
+Suggests:
+    aisdk,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+NeedsCompilation: no

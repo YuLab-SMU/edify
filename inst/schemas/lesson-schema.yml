@@ -1,0 +1,55 @@
+frontmatter:
+  required:
+    - title
+    - lesson_id
+    - audience
+    - difficulty
+    - goals
+    - runtime
+    - assessment
+  optional:
+    - prerequisites
+    - tags
+runtime:
+  required:
+    - mode
+    - coach
+  coach_required:
+    - style
+    - direct_answer
+    - max_hint_level
+assessment:
+  required:
+    - pass_rule
+    - retries
+task:
+  required:
+    - prompt
+    - edify-check
+  check_types:
+    - expression
+    - object
+    - output
+blocks:
+  edify_check:
+    required:
+      - type
+    by_type:
+      expression:
+        - solution
+      object:
+        - solution
+      output:
+        - expected
+  edify_hint:
+    level_prefix: level
+  edify_rubric:
+    optional:
+      - pass
+      - partial
+      - fail
+  edify_remediation:
+    optional:
+      - retry
+      - exhausted
+      - pass
